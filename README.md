@@ -9,8 +9,8 @@ operations discipline that keeps production up. That conviction is now a product
 private cloud platform I created and lead.
 
 You will not find much public code here. My work runs in production under SLAs and NDAs, not in public
-repos: Linux, storage, networking, SRE, and Kubernetes, 17+ years of it, much of it on bare metal for
-clients in regulated sectors.
+repos: Linux, storage, networking, SRE, and Kubernetes, since the end of the 2000s, much of it on bare
+metal for clients in regulated sectors.
 
 **In the community**
 - Program Co-Chair and Co-Organizer, Kubernetes Austin CNCF chapter
